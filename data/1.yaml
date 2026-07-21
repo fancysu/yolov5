@@ -1,0 +1,7 @@
+test: D:/yolov5-master/data/dataSet_path/test.txt
+
+nc: 13
+
+# class names
+names: ["agricultural","airplane","plane","baseballdiamond","beach","buildings","forest","freeway",
+        "car","river","runway","sparseresidential","cottage"]

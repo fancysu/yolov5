@@ -1,0 +1,10 @@
+train: D:/yolov5-master/data/dataSet_path/train.txt
+val: D:/yolov5-master/data/dataSet_path/val.txt
+test: D:/yolov5-master/data/dataSet_path/test.txt
+# number of classes
+nc: 5
+
+# class names
+names: ["airplane","plane","beach","sparseresidential","cottage"]
+#训练集以及验证集（train.txt和val.txt）的路径（可以改为相对路径）,以及 目标的类别数目和类别名称。
+#train中存放路径和目标的
